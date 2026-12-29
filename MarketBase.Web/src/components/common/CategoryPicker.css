@@ -1,0 +1,58 @@
+/* This file defines the category selection grid and card styling. */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.category-card {
+  border-radius: var(--card-radius-md);
+  padding: 24px;
+  background: var(--bg-input);
+  border: 1px solid rgba(209, 213, 219, 0.9);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease-out;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.category-card:hover {
+  background: var(--chip-active-bg);
+  border-color: #4ade80;
+  box-shadow: 0 16px 40px rgba(22, 163, 74, 0.18);
+  transform: translateY(-4px);
+}
+
+.category-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0f2fe;
+}
+
+.category-image {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.category-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-main);
+}
+
+.category-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}

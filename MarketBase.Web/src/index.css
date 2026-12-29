@@ -1,0 +1,19 @@
+/*
+ * This file is the single entry point for global styling.
+ * It imports the style layers in a consistent order.
+ */
+ 
+/* This import loads global design tokens (CSS variables for colors, radii, and shared sizes). */
+@import "./styles/tokens.css";
+
+/* This import loads base styles (body defaults, direction helpers, utilities, keyframes). */
+@import "./styles/base.css";
+
+/* This import loads shared UI components (typography, section cards, forms, buttons, chips, messages, spinner). */
+@import "./styles/components.css";
+
+/* This import loads layout primitives (page wrappers, reusable card containers, action bars, listing row cards). */
+@import "./styles/layout.css";
+
+/* This import loads page-specific styles (page header helpers and auth page styles). */
+@import "./styles/pages.css";

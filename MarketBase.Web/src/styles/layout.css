@@ -1,0 +1,95 @@
+/* This file defines shared page layout wrappers and reusable card containers. */
+
+/* Page wrappers. */
+.page-wrapper,
+.my-listings-root {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px 80px;
+  box-sizing: border-box;
+}
+
+/* Base card containers. */
+.page-card,
+.my-listings-layout,
+.auth-card,
+.filters-container,
+.contact-form-container,
+.listing-row-card,
+.home-listing-card {
+  width: 100%;
+  background: var(--surface-card);
+  border-radius: var(--card-radius);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+  padding: 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Per-container overrides. */
+.page-card {
+  max-width: var(--card-max-width);
+  min-height: 600px;
+}
+
+.my-listings-layout {
+  max-width: 1100px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0 1.5rem;
+  min-height: auto;
+}
+
+.auth-card {
+  max-width: 480px;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 3rem;
+  box-shadow: var(--shadow-card-strong);
+}
+
+.filters-container {
+  padding: 32px;
+  margin-bottom: 40px;
+  box-shadow: var(--shadow-card-subtle);
+}
+
+.contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: right;
+}
+
+/* Horizontal listing cards. */
+.listing-row-card,
+.home-listing-card {
+  border-radius: var(--card-radius-md);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Page action bars. */
+.action-bar-top {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.action-bar-bottom {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-subtle);
+  width: 100%;
+}

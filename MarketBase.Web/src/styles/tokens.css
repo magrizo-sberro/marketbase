@@ -1,0 +1,93 @@
+
+/* This file defines global design tokens (CSS variables) used across the app. */
+
+:root {
+  /* Brand colors. */
+  --primary-green: #16a34a;
+  --primary-hover: #15803d;
+
+  /* Surfaces. */
+  --bg-page: #f4f5f7;
+  --bg-input: #f9fafb;
+  --surface-card: #ffffff;
+  --bg-disabled: #f3f4f6;
+  --bg-google-hover: #f8f9fa;
+
+  /* Borders and text. */
+  --border-color: #d1d5db;
+  --border-subtle: #e5e7eb;
+  --divider-soft: #f3f4f6;
+  --border-card: rgba(148, 163, 184, 0.26);
+  --border-google: #dadce0;
+
+  --text-main: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --text-inverse: #ffffff;
+  --text-google: #3c4043;
+
+  --text-success: #10b981;
+  --text-error: #ef4444;
+
+  /* Radius. */
+  --card-radius: 24px;
+  --card-radius-md: 20px;
+  --card-radius-sm: 16px;
+
+  --input-radius: 12px;
+  --input-radius-sm: 10px;
+
+  --radius-pill: 999px;
+
+  /* Sizes. */
+  --input-height: 42px;
+  --sort-height: 40px;
+
+  /* Shadows. */
+  --shadow-card: 0 20px 45px rgba(15, 23, 42, 0.12);
+  --shadow-card-strong: 0 10px 28px rgba(15, 23, 42, 0.18);
+  --shadow-card-soft: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --shadow-card-subtle: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+
+  --shadow-button: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(22, 163, 74, 0.1);
+
+  --shadow-google-hover-1: 0 1px 3px rgba(60, 64, 67, 0.3);
+  --shadow-google-hover-2: 0 4px 8px rgba(60, 64, 67, 0.15);
+
+  --shadow-btn-edit-hover: 0 4px 12px rgba(37, 99, 235, 0.25);
+  --shadow-btn-delete-hover: 0 4px 12px rgba(220, 38, 38, 0.25);
+  --shadow-secondary-hover: 0 4px 12px rgba(15, 23, 42, 0.1);
+
+  --shadow-chip-active: 0 2px 5px rgba(22, 163, 74, 0.1);
+
+  /* Status colors (messages). */
+  --msg-error-bg: #fef2f2;
+  --msg-error-text: #b91c1c;
+  --msg-error-border: #fecaca;
+
+  --msg-success-bg: #f0fdf4;
+  --msg-success-text: #166534;
+  --msg-success-border: #bbf7d0;
+
+  --msg-info-bg: #f0f9ff;
+  --msg-info-text: #0369a1;
+  --msg-info-border: #bae6fd;
+
+  /* Chip colors. */
+  --chip-active-bg: #ecfdf3;
+  --chip-active-text: #166534;
+
+  /* Button colors. */
+  --btn-edit: #3b82f6;
+  --btn-edit-hover: #2563eb;
+  --btn-delete: #ef4444;
+  --btn-delete-hover: #dc2626;
+
+  /* Spinner. */
+  --spinner-track: rgba(0, 0, 0, 0.1);
+  --spinner-accent: #3498db;
+
+  /* Layout. */
+  --card-max-width: 900px;
+}

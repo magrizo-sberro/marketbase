@@ -1,0 +1,73 @@
+/* This file defines the pagination layout and the page buttons appearance. */
+
+.page-navigation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.pages-list {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+/* Button base styles. */
+.page-nav-btn {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  color: #374151;
+  min-width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 500;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.page-nav-btn:hover:not(:disabled) {
+  background-color: var(--divider-soft);
+  border-color: var(--border-color);
+}
+
+.page-nav-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  border-color: var(--divider-soft);
+  background-color: var(--bg-input);
+}
+
+/* Active state (current page). */
+.page-nav-btn.active {
+  background-color: var(--primary-green);
+  color: var(--text-inverse);
+  border-color: var(--primary-green);
+  font-weight: 700;
+  box-shadow: 0 2px 4px rgba(34, 197, 94, 0.2);
+}
+
+/* Arrow button tweaks. */
+.arrow-btn {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  padding-bottom: 2px;
+}
+
+/* Ellipsis placeholder. */
+.dots {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  padding-bottom: 8px;
+  min-width: 20px;
+  user-select: none;
+}

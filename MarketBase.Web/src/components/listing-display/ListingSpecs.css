@@ -1,0 +1,35 @@
+/* This file defines the listing specs grid styles used in the listing details page. */
+
+.details-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.6rem;
+  background: var(--bg-input);
+  border-radius: var(--card-radius-sm);
+  padding: 1.3rem 1.5rem;
+  border: 1px solid rgba(209, 213, 219, 0.95);
+}
+
+.details-extra-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: baseline;
+}
+
+.details-extra-label {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #047857;
+}
+
+.details-extra-value {
+  font-size: 1.3rem;
+  color: var(--text-main);
+}
+
+@media (max-width: 900px) {
+  .details-extra-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

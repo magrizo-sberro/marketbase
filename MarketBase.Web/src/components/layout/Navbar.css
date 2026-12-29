@@ -1,0 +1,90 @@
+/* This file defines the navbar layout and its responsive behavior. */
+
+.navbar {
+  background-color: var(--primary-green);
+  padding: 14px 32px;
+  color: var(--text-inverse);
+  font-family: inherit;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Logo. */
+.navbar-logo {
+  font-size: 1.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Links group. */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Button. */
+.navbar-button {
+  background-color: transparent;
+  border: 1px solid var(--text-inverse);
+  border-radius: var(--radius-pill);
+  color: var(--text-inverse);
+  font-size: 0.95rem;
+  padding: 6px 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.05s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.navbar-button:hover {
+  background-color: var(--text-inverse);
+  color: var(--primary-green);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.6);
+  transform: translateY(1px);
+}
+
+/* Google icon circle. */
+.navbar-google-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--text-inverse);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: #4285f4;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    padding: 12px 16px;
+  }
+
+  .navbar-logo {
+    font-size: 1.4rem;
+  }
+
+  .navbar-links {
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}

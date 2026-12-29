@@ -1,0 +1,81 @@
+/* This file defines the ProfileForm layout and the visibility chips styling. */
+
+.profile-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Visibility chips (unique to this form). */
+.visibility-options-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px dashed #cbd5e1;
+  margin-top: 32px;
+}
+
+.visibility-chips-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.visibility-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+  background-color: var(--surface-card);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  min-width: 140px;
+}
+
+.visibility-chip:hover {
+  border-color: var(--primary-green);
+  color: var(--primary-green);
+  background-color: var(--msg-success-bg);
+}
+
+.visibility-chip input {
+  display: none;
+}
+
+.visibility-chip.active {
+  border-color: var(--primary-green);
+  background-color: #dcfce7;
+  color: var(--primary-hover);
+  box-shadow: 0 2px 5px rgba(22, 163, 74, 0.15);
+}
+
+.visibility-helper {
+  text-align: center;
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Responsive layout adjustments. */
+@media (max-width: 640px) {
+  .visibility-chips-wrapper {
+    flex-direction: column;
+  }
+
+  .visibility-chip {
+    width: 100%;
+  }
+}

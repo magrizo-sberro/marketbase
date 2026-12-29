@@ -1,0 +1,66 @@
+/* This file defines the layout and typography styles for the listing details form section. */
+/* It includes the grid layout, labels, helper text, and required field indicator styling. */
+
+/* Layout container for the section. */
+.listing-field-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+/* Header area (title + description) of the section. */
+.listing-section-header {
+  margin-bottom: 24px;
+}
+
+/* Section title typography. */
+.listing-section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  color: var(--text-main);
+}
+
+/* Section helper paragraph typography. */
+.listing-section-description {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Grid layout shared by title/price and category-specific fields. */
+.listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+/* Wrapper for each label + input block. */
+.listing-field-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* Label typography shared across inputs. */
+.listing-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* Helper messages under fields. */
+.listing-helper-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Divider between global fields and category-specific section. */
+.listing-category-fields {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}

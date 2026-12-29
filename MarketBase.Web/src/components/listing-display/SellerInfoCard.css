@@ -1,0 +1,74 @@
+/* This file defines the seller information card layout, including the header, note, and contact rows. */
+
+/* Card container. */
+.seller-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--card-radius-sm);
+  padding: 24px;
+  margin-top: 24px;
+  margin-bottom: 32px;
+  box-shadow: var(--shadow-card-soft);
+}
+
+/* Header row. */
+.seller-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Note styling. */
+.seller-note {
+  font-size: 1.05rem;
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  background-color: var(--surface-card);
+  border: 1px solid #e2e8f0;
+  border-right: 4px solid var(--text-success);
+  padding: 16px;
+  border-radius: var(--input-radius);
+}
+
+/* Contact info list. */
+.seller-info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Contact row. */
+.seller-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--surface-card);
+  border: 1px solid #cbd5e1;
+  padding: 14px 20px;
+  border-radius: var(--input-radius);
+  transition: all 0.2s ease;
+}
+
+.seller-info-row:hover {
+  border-color: #94a3b8;
+  background-color: #f1f5f9;
+}
+
+/* Shared label/value text. */
+.seller-label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.seller-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  direction: ltr;
+}

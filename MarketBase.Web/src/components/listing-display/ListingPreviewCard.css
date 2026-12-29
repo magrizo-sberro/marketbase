@@ -1,0 +1,110 @@
+/* This file defines the listing preview card layout styles. */
+
+/* Card layout. */
+.listing-row-card {
+  background: var(--surface-card);
+  border-radius: var(--card-radius-md);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.listing-row-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transform: translateX(-4px);
+}
+
+/* Content layout. */
+.listing-content-left {
+  text-align: right;
+  flex: 1;
+}
+
+.listing-content-right {
+  margin-right: 20px;
+}
+
+.listing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.listing-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.listing-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+  color: var(--text-main);
+}
+
+/* Owner badge. */
+.badge-owner {
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.listing-meta-info {
+  display: flex;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Preview badges. */
+.listing-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.info-badge {
+  font-size: 0.8rem;
+  background: #e0f2fe;
+  color: var(--msg-info-text);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+
+/* Description and price. */
+.listing-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.listing-price {
+  font-weight: 700;
+  color: var(--primary-green);
+  font-size: 1.1rem;
+}
+
+/* Thumbnail. */
+.listing-img-thumb {
+  width: 180px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--input-radius);
+  background: var(--bg-disabled);
+  flex-shrink: 0;
+}

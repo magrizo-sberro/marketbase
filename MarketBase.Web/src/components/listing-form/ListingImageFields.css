@@ -1,0 +1,192 @@
+/* This file defines the layout and visual styles for the listing images section. */
+/* It covers the upload cards, preview grid, remove buttons, and small utility helpers. */
+
+/* Section header wrapper above the upload grid. */
+.listing-section-heading {
+  margin-bottom: 24px;
+}
+
+/* Two-column responsive layout for main and additional images cards. */
+.listing-upload-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+/* Card container that groups upload controls and previews. */
+.listing-upload-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--card-radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Header row inside each upload card (label + chips). */
+.listing-upload-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+/* Small "required" chip. */
+.listing-chip {
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+}
+
+/* Hide raw file input UI and use the styled label as the clickable surface. */
+.listing-upload-input {
+  display: none;
+}
+
+/* Clickable upload surface (main uploader and additional uploader). */
+.listing-upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-card);
+  border: 2px dashed #cbd5e1;
+  border-radius: var(--input-radius);
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  min-height: 140px;
+}
+
+/* Hover feedback for upload surface. */
+.listing-upload-box:hover {
+  border-color: var(--primary-green);
+  background: var(--msg-success-bg);
+}
+
+/* Compact uploader used for the additional images button. */
+.small-uploader {
+  min-height: 80px;
+  padding: 10px;
+}
+
+/* Upload title text. */
+.listing-upload-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--primary-green);
+  margin-bottom: 4px;
+}
+
+/* Upload subtitle text. */
+.listing-upload-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Grid that displays existing and new image previews. */
+.existing-images-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Preview container for both main image and thumbnails. */
+.existing-image-preview {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  border-radius: var(--input-radius);
+  overflow: hidden;
+  border: 2px solid #e2e8f0;
+  margin-bottom: 12px;
+}
+
+/* Thumbnail variant used for additional images. */
+.existing-image-preview.small {
+  height: 100px;
+  width: 100px;
+}
+
+/* The actual image element inside preview containers. */
+.preview-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Remove button placed over each preview item. */
+.btn-remove-image {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: rgba(239, 68, 68, 0.9);
+  color: var(--text-inverse);
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: transform 0.2s;
+  z-index: 10;
+}
+
+/* Hover feedback for the remove button. */
+.btn-remove-image:hover {
+  transform: scale(1.1);
+  background: var(--btn-delete-hover);
+}
+
+/* Small label in the corner describing the image origin (existing/new). */
+.preview-label {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  color: var(--text-inverse);
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Background variants for "existing" and "new" labels. */
+.preview-label.existing {
+  background: rgba(107, 114, 128, 0.85);
+}
+
+.preview-label.new {
+  background: rgba(16, 185, 129, 0.85);
+}
+
+/* Smaller label variant used in thumbnails. */
+.preview-label.mini {
+  font-size: 0.65rem;
+  padding: 1px 4px;
+}
+
+.text-info {
+  color: var(--msg-info-text);
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
