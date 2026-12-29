@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
-import { useAuth } from "../../context/AuthProvider";
+import { useAuth } from "../../context/AuthContext";
 import { getMyFavorites } from "../../services/favoritesService";
 import usePaginationAndSort from "../common/usePaginationAndSort";
 

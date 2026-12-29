@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from "react";
-import { useAuth } from "../../context/AuthProvider";
+import { useAuth } from "../../context/AuthContext";
 import { getCurrentUser, updateProfile } from "../../services/userService";
 import {getInitialVisibility, validateProfileForm, buildProfilePayload, MAX_TAGLINE_LENGTH} from "../../utils/profileUtils";
 

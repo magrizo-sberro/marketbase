@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useAuth } from "../context/AuthProvider";
+import { useAuth } from "../context/AuthContext";
 import useListingSearch from "../hooks/listings/useListingSearch";
 import useCategories from "../hooks/categories/useCategories";
 import CategoryPicker from "../components/common/CategoryPicker";

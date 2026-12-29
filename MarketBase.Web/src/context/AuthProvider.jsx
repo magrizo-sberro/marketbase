@@ -1,9 +1,9 @@
-import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
+import { AuthContext } from "./AuthContext";
 import { auth } from "../firebase";
 import { syncUser } from "../services/userService";
 
-const AuthContext = createContext(null);
 const googleProvider = new GoogleAuthProvider();
 
 /*
@@ -84,7 +84,7 @@ export const AuthProvider = ({ children }) => {
   const logout = () => signOut(auth);
 
   // This function returns a Firebase ID token for API calls, or null when not authenticated.
-  const getIdToken = async (forceRefresh = false) => {
+  const getIdToken = useCallback(async (forceRefresh = false) => {
     if (!firebaseUser) {
       return null;
     }
@@ -94,11 +94,11 @@ export const AuthProvider = ({ children }) => {
     } catch {
       return null;
     }
-  };
+  }, [firebaseUser]);
 
   const contextValue = useMemo(() => {
     return { currentUser, firebaseUser, loading, loginWithGoogle, logout, getIdToken };
-  }, [currentUser, firebaseUser, loading]);
+  }, [currentUser, firebaseUser, loading, getIdToken]);
 
   return (
     <AuthContext.Provider value={contextValue}>
@@ -106,6 +106,3 @@ export const AuthProvider = ({ children }) => {
     </AuthContext.Provider>
   );
 };
-
-// This hook returns the auth context value and centralizes context consumption.
-export const useAuth = () => useContext(AuthContext);

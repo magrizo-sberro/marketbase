@@ -4,7 +4,7 @@ MarketBase is a second-hand marketplace where buyers can search by product speci
 
 **React** (Vite) · **ASP.NET Core Web API** (C#) · **MongoDB** · **Firebase Authentication** · **Firebase Storage**
 
-We built MarketBase as a two-person project for the Object-Oriented Programming Workshop at The Open University of Israel. The project received a grade of **90**. This portfolio snapshot includes documentation and refinements we added after submission.
+We built MarketBase as a two-person project for the Object-Oriented Programming Workshop at The Open University of Israel. The project received a grade of **90**. We updated the documentation and made minor improvements after submitting the project.
 
 [Architecture](docs/architecture.md) · [Screenshots](#screenshot-gallery) · [Setup](#local-setup) · [Checks](#manual-checks)
 
@@ -13,6 +13,7 @@ We built MarketBase as a two-person project for the Object-Oriented Programming 
   <a href="docs/screenshots/03-create-car-listing-form-images.png"><img src="docs/screenshots/03-create-car-listing-form-images.png" alt="Car listing form with mileage, model year, a main photo and four additional photos" width="368"></a>
 </p>
 <p align="center"><em>Searching for a laptop and listing a car. Select either screenshot to see it at full size.</em></p>
+<p align="center"><strong><a href="#screenshot-gallery">View 11 more screenshots</a></strong></p>
 
 ## Marketplace features
 
@@ -33,6 +34,8 @@ Anyone can search and view listing details. On Google sign-in, the client syncs 
 The browser uploads photos directly to Firebase Storage. The API checks the bucket and seller path in each image URL. It attempts to delete obsolete photos when a listing is updated or deleted.
 
 ## Screenshot gallery
+
+Expand each section below to view additional screenshots.
 
 <details>
 <summary>Browsing and listing details (4 screenshots)</summary>

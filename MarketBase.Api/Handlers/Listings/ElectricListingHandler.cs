@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using MarketBase.Api.Dtos.Listings.Create;
 using MarketBase.Api.Dtos.Listings.Update;
 using MarketBase.Api.Models.Listings;
+using MongoDB.Bson;
 using MongoDB.Driver;
 
 namespace MarketBase.Api.Handlers.Listings
@@ -108,6 +109,13 @@ namespace MarketBase.Api.Handlers.Listings
             {
                 combinedFilter &= listingFilterBuilder.OfType<ElectricListing>(
                     electronicsFilterBuilder.Eq(listing => listing.Brand, brand));
+                hasAnyFilter = true;
+            }
+
+            if (filters.TryGetValue("model", out var model) && !string.IsNullOrWhiteSpace(model))
+            {
+                combinedFilter &= listingFilterBuilder.OfType<ElectricListing>(
+                    electronicsFilterBuilder.Regex(listing => listing.Model, new BsonRegularExpression(model, RegexCaseInsensitive)));
                 hasAnyFilter = true;
             }
 

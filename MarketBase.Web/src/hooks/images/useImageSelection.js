@@ -1,5 +1,7 @@
-import { useState, useCallback, useEffect } from "react";
+import { useState, useCallback } from "react";
 import { DEFAULT_MAX_IMAGES, normalizeFileSelection, validateImageFile } from "../../utils/imageUtils";
+
+const EMPTY_ARRAY = [];
 
 /*
  * This hook handles the user interaction part of selecting images.
@@ -8,12 +10,13 @@ import { DEFAULT_MAX_IMAGES, normalizeFileSelection, validateImageFile } from ".
  */
 
 const useImageSelection = (
-  initialExistingUrls = [],
+  initialExistingUrls = EMPTY_ARRAY,
   maxAdditionalImages = DEFAULT_MAX_IMAGES,
   maxSizeBytes
 ) => {
   const [mainImageFile, setMainImageFile] = useState(null);
   const [additionalImageFiles, setAdditionalImageFiles] = useState([]);
+  const [previousInitialUrls, setPreviousInitialUrls] = useState(initialExistingUrls);
   const [existingUrls, setExistingUrls] = useState(initialExistingUrls);
 
   const [error, setError] = useState("");
@@ -35,12 +38,13 @@ const useImageSelection = (
    * If the parent component updates the list of existing images (for example, after data fetching),
    * ensure local state stays in sync with the prop.
    */
-  useEffect(() => {
+  if (previousInitialUrls !== initialExistingUrls) {
+    setPreviousInitialUrls(initialExistingUrls);
     setExistingUrls((prev) =>
       areUrlArraysEqual(prev, initialExistingUrls) ? prev : initialExistingUrls
     );
     setWasSelectionSliced(false);
-  }, [initialExistingUrls]);
+  }
 
   // A helper to clear everything, useful when closing the form or switching modes.
   const resetSelection = useCallback(() => {
